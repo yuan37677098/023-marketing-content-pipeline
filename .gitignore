@@ -1,0 +1,22 @@
+# 文档（全部不上传）
+文档/
+
+# API 密钥和敏感文件
+.env
+*.key
+
+# 数据库（本地运行生成）
+*.db
+*.sqlite
+*.sqlite3
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 运行时数据
+代码/data/
+
+# IDE
+.vscode/
+.idea/
